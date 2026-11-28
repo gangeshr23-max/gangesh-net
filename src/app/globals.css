@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
+
 :root {
   --ink: #f3f1ea;
-  --muted: #aab8c3;
+  --muted: #c3cfd8;
   --paper: #071521;
   --paper-2: #0b1d2a;
   --white: #102838;
@@ -54,3 +55,6 @@ a.contact-card:hover { border-color:var(--accent); background:var(--surface-rais
   .section { padding: 72px 0; }
   .section-tight { padding: 56px 0; }
 }
+
+/* Legacy white section utilities must use the dark theme surface. */
+.bg-white { background-color: var(--paper-2); }
